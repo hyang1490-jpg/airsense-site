@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirSense — プライバシーポリシー / Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 760px; margin: 40px auto; padding: 0 20px;
+    font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", Segoe UI, sans-serif;
+    line-height: 1.75; color: #1f2937; }
+  h1 { font-size: 1.7rem; border-bottom: 3px solid #4F46E5; padding-bottom: .3em; }
+  h2 { margin-top: 2.2em; color: #4F46E5; }
+  h3 { margin-top: 1.6em; font-size: 1.05rem; }
+  .meta { color: #6b7280; font-size: .9rem; }
+  hr { border: none; border-top: 1px solid #e5e7eb; margin: 2.5em 0; }
+  code { background: #f3f4f6; padding: .1em .4em; border-radius: 4px; font-size: .9em; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e7eb; } h2 { color: #a5b4fc; }
+    code { background: #374151; } .meta { color: #9ca3af; }
+  }
+</style>
+</head>
+<body>
+<h1>AirSense — プライバシーポリシー / Privacy Policy</h1>
+<p class="meta">最終更新日 / Last updated: 2026-06-27</p>
+
+<hr>
+<h2>日本語</h2>
+<p>AirSense（以下「本拡張機能」）は、ユーザーのプライバシーを最優先に設計された Chrome 拡張機能です。本拡張機能は <strong>ローカルファースト</strong> かつ <strong>BYOK（Bring Your Own Key）</strong> 方式を採用しており、開発者はサーバーを一切運用していません。</p>
+
+<h3>1. 取得・処理する情報</h3>
+<ul>
+  <li><strong>入力した内容</strong>（場面・人物・発言・追問など）：AI 分析を生成するため、あなたが設定した AI プロバイダ（既定では DeepSeek）の API へ送信されます。生成された会話履歴はあなたのブラウザ内にのみ保存されます。</li>
+  <li><strong>API キー</strong>：あなた自身が設定したキーは、ブラウザのローカルストレージ（<code>chrome.storage.local</code>）にのみ保存され、設定した AI プロバイダへの認証以外の目的では一切送信されません。</li>
+  <li><strong>選択テキスト（任意）</strong>：右クリックメニューを使った場合に限り、あなたが選択したテキストを読み取り、入力欄に挿入します。あなたの操作時のみ動作します。</li>
+</ul>
+
+<h3>2. 情報の保存場所</h3>
+<p>すべてのデータ（会話履歴・設定・API キー）は、<strong>あなたのブラウザ内</strong>（IndexedDB および <code>chrome.storage.local</code>）にのみ保存されます。<strong>開発者はサーバーを運用しておらず、あなたのデータを受信・保存・閲覧することは一切ありません。</strong></p>
+
+<h3>3. 第三者への送信</h3>
+<p>分析の生成のため、あなたが入力した内容は、あなたが設定した <strong>AI プロバイダ（既定：DeepSeek、<code>api.deepseek.com</code>）</strong> へ HTTPS 経由で送信されます。当該データの取り扱いは、各プロバイダのプライバシーポリシーに従います。プロバイダの API エンドポイントはユーザーが設定で変更できます。</p>
+
+<h3>4. 行わないこと</h3>
+<p>本拡張機能は、アクセス解析・トラッキング・広告配信を行いません。ユーザーデータの販売・第三者への提供（前項の AI プロバイダへの処理委託を除く）も行いません。</p>
+
+<h3>5. ユーザーによる管理</h3>
+<ul>
+  <li>アプリ内で会話履歴を削除できます。</li>
+  <li>設定画面で API キーを削除できます。</li>
+  <li>拡張機能をアンインストールすると、ローカルに保存されたすべてのデータが削除されます。</li>
+</ul>
+
+<h3>6. お問い合わせ</h3>
+<p>ご質問・ご要望は次の連絡先までお願いします： <strong>hyang1490@gmail.com</strong></p>
+
+<hr>
+<h2>English</h2>
+<p>AirSense (the "Extension") is a Chrome extension designed with user privacy as the top priority. It is <strong>local-first</strong> and uses a <strong>BYOK (Bring Your Own Key)</strong> model. The developer operates <strong>no servers</strong>.</p>
+
+<h3>1. Information We Process</h3>
+<ul>
+  <li><strong>Content you enter</strong> (scenes, people, statements, follow-up questions): sent to the AI provider you configure (DeepSeek by default) to generate the analysis. The resulting conversation history is stored only within your browser.</li>
+  <li><strong>Your API key</strong>: stored only in your browser's local storage (<code>chrome.storage.local</code>) and never transmitted anywhere except as authentication to the AI provider you configure.</li>
+  <li><strong>Selected text (optional)</strong>: only when you use the right-click context menu, the text you selected is read and placed into the input field. It runs only on your action.</li>
+</ul>
+
+<h3>2. Where Data Is Stored</h3>
+<p>All data (conversation history, settings, API key) is stored <strong>only within your browser</strong> (IndexedDB and <code>chrome.storage.local</code>). <strong>The developer runs no server and never receives, stores, or accesses your data.</strong></p>
+
+<h3>3. Third-Party Transmission</h3>
+<p>To generate analysis, the content you enter is sent over HTTPS to the <strong>AI provider you configure (default: DeepSeek, <code>api.deepseek.com</code>)</strong>. Such data is handled under that provider's privacy policy. The provider's API endpoint is user-configurable.</p>
+
+<h3>4. What We Do Not Do</h3>
+<p>The Extension performs no analytics, tracking, or advertising. We do not sell or share user data with third parties (other than the AI provider used to process your request, as described above).</p>
+
+<h3>5. Your Controls</h3>
+<ul>
+  <li>Delete conversation history from within the app.</li>
+  <li>Remove your API key from the settings page.</li>
+  <li>Uninstalling the Extension deletes all locally stored data.</li>
+</ul>
+
+<h3>6. Contact</h3>
+<p>For questions or requests, contact: <strong>hyang1490@gmail.com</strong></p>
+</body>
+</html>
